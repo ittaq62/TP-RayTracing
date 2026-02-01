@@ -1,0 +1,9 @@
+# P3: colors in ASCII
+P3
+# columns rows
+3 2
+# max color
+255
+# RGB triplets
+255 0 0 0 255 0 0 0 255
+255 255 0 255 255 255 0 0 0
