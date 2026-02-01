@@ -1,6 +1,6 @@
 # TP Ray Tracing - R6.05
 
-**Auteur :** ittaq61
+**Auteur :** ittaq62
 
 ---
 
